@@ -45,8 +45,112 @@ Quy chuẩn đặt tên rất quan trọng trong việc duy trì và khả năng
 
 ### Tên các thành phần và file
 
-> **Nên** sử dụng tên viết hoa đầu mỗi từ cho tên lớp. Đặt tên thành phần tương ứng với tên file.
+> STYLE 02-03
+
+> **Nên** sử dụng [upper camel case](http://wiki.c2.com/?UpperCamelCase) cho tên lớp. Đặt tên thành phần tương ứng với tên file.
 
 > **Nên** mở rộng tên thành phần với hậu tố loại thành phần (ví dụ, `Component`, `Directive`, `Module`, `Pipe`, `Service`).
 
-> **Nên**
+> **Nên** đặt tên file với hậu tố loại file (ví dụ, `.component.ts`, `.directive.ts`, `.pipe.ts`, `.module.ts`, `.service.ts`).
+
+### Tên service
+
+> STYLE 02-04
+
+> **Nên** sử dụng tên nhất quán cho mọi service được đặt tên theo đặc điểm của nó.
+
+> **Nên** sử dụng [upper camel case](http://wiki.c2.com/?UpperCamelCase) cho service.
+
+> **Nên** đặt hậu tố `Service`.
+
+### Bootstrapping
+
+> STYLE 02-05
+
+> **Nên** đặt bootstrapping và platform logic cho ứng dụng trong file `main.ts`.
+
+> **Nên** thêm hàm kiểm soát lỗi (error handling) trong bootstrapping logic.
+
+> **Tránh** đặt logic của ứng dụng vào `main.ts`. Thay vào đó đặt chúng trong một component hoặc service.
+
+### Directive Selector
+
+> STYLE 02-06
+
+> **Nên** sử dụng [lower camel case](http://wiki.c2.com/?LowerCamelCase) cho tên selector của directive.
+
+### Tiền tố tự tạo cho component
+
+> STYLE 02-07
+
+> **Nên** sử dụng selector gạch ngang, viết thường. (ví dụ, `admin-users`).
+
+> **Nên** sử dụng tiền tố tự tạo cho component selector.
+
+> **Nên** sử dụng tiền tố mà định nghĩa rõ đặc điểm của nó hoặc của bản thân ứng dụng.
+
+
+### Tiền tố tự tạo cho directive
+
+> STYLE 02-08
+
+> **Nên** sử dụng tiền tố tự tạo cho directive selector.
+
+> **Nên** sử dụng [lower camel case](http://wiki.c2.com/?LowerCamelCase) mà là _non-element_, tránh bị trùng với các thuộc tính HTML.
+
+### Tên pipe
+
+> STYLE 02-09
+
+### Tên file unit test
+
+> STYLE 02-10
+
+### Tên file test end-to-end
+
+> STYLE 02-11
+
+### Tên Angular NgModule
+
+> STYLE 02-12
+
+## Chuẩn Code
+Tập hợp các chuẩn code, đặt tên, dấu cách.
+
+### Lớp
+
+> STYLE 03-01
+
+> **Nên** sử dụng [upper camel case](http://wiki.c2.com/?UpperCamelCase) cho tên lớp
+
+### Hằng
+
+> STYLE 03-02
+
+> **Nên** khai báo biến với `const` nếu giá trị chúng không thay đổi trong ứng dụng.
+
+> **Xem xét** đặt tên `const` là [lower camel case](http://wiki.c2.com/?LowerCamelCase).
+
+> **Nên** để nguyên các `const` _đã có_ là UPPER_SNAKE_CASE.
+
+### Interface
+
+> STYLE 03-03
+
+> **Nên** đặt tên interface sử dụng [upper camel case](http://wiki.c2.com/?UpperCamelCase).
+
+> **Xem xét** đặt tên interface không có tiền tố `I`.
+
+> **Xem xét** sử dụng lớp thay cho interface.
+
+### Thuộc tính và phương thức
+
+> STYLE 03-04
+
+> **Nên** sử dụng [lower camel case](http://wiki.c2.com/?LowerCamelCase) cho tên thuộc tính và phương thức.
+
+> **Tránh** đặt tiền tố cho phương thức và thuộc tính private bằng dấu gạch dưới.
+
+### Khoảng cách dòng import
+
+> STYLE 03-06
