@@ -154,3 +154,51 @@ Tập hợp các chuẩn code, đặt tên, dấu cách.
 ### Khoảng cách dòng import
 
 > STYLE 03-06
+
+## Cấu trúc app và Angular Modules
+Tất cả phần mã nguồn của ứng dụng đặt trong folder có tên là `app`. Tất cả các tính năng sẽ được đặt trong thư mục riêng của nó, đi cùng với modules tương ứng
+Mỗi component, service, và pipe được đặt trong file riêng. Tất cả các thư viện bên ngoài phải được lưu ở một thư mục khác với thư mục `app`.
+
+### LIFT
+> STYLE 04-01
+
+> **Nên** cấu trúc ứng dụng để bạn có thể `L`ocate mã nguồn nhanh, `I`dentify mã nguồn, giữ cho cấu trúc `F`lattest nhất có thể, và `T`ry để nó được DRY.
+
+> **Nên** xác định kiến trúc theo 4 nguyên tắc cơ bản, đã được liệt kê theo mức độ quan trọng
+
+#### Locate
+> STYLE 04-02
+
+> **Nên** đặt mã nguồn ở những nơi trực quan, đơn giản và nhanh.
+
+#### Identify
+> STYLE 04-03
+
+> **Nên** đặt tên file để bạn biết file đó chứa và thể hiện cho cái gì.
+
+> **Tránh** các file có nhiều components, nhiều services hoặc hỗn tạp.
+
+#### Flat
+> STYLE 04-04
+
+> **Nên** giữ cho cấu trúc thư mục phẳng nhất có thể.
+
+> **Xem xét** việc tạo các thư mục con khi một thư mục có 7 files hoặc nhiều hơn.
+
+> **Xem xét** cấu hình IDE để ẩn đi các file làm mất tập trung, không thích hợp như các file tự động sinh ra như `.js` hay `.js.map`
+
+#### T-DRY (Try to be DRY)
+> STYLE 04-05
+
+> **Nên** DRY (Don't Repeat Yourself) tức là không nên lặp lại code.
+
+> **Tránh** việc trở thành quá DRY làm bạn bị hạn chế khả năng đọc hiểu mã nguồn.
+
+
+
+
+
+
+
+
+
