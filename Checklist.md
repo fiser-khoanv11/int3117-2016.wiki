@@ -194,9 +194,26 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 > **Tránh** việc trở thành quá DRY làm bạn bị hạn chế khả năng đọc hiểu mã nguồn.
 
+#### Cấu trúc tổng quan
+> STYLE 04-06
 
+> **Nên** bắt đầu đơn giản trước nhưng hãy nhớ rằng ứng dụng sẽ xây dựng lớn dần.
 
+> **Nên** nhìn việc ngắn hạn để thực hiện trước khi nhìn việc dài hạn.
 
+#### Cấu trúc thư mục
+> STYLE 04-07
+
+> **Nên** tạo tên thư mục biểu diễn đúng chức năng của nó.
+
+> **Nên** tạo Angular module cho mỗi tính năng.
+
+#### Module gốc
+> STYLE 04-08
+
+> **Nên** tạo Angular module trong thư mục gốc (Ví dụ `/app`)
+
+> **Cân nhắc** việc đặt tên cho module gốc `app.module.ts`
 
 
 
