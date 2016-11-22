@@ -213,9 +213,15 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 > **Nên** tạo Angular module trong thư mục gốc (Ví dụ `/app`)
 
-> **Cân nhắc** việc đặt tên cho module gốc `app.module.ts`
+> **Cân nhắc** việc đặt tên cho module gốc `app.module.ts`.
 
+#### Module tính năng
+> STYLE 04-09
 
+> **Nên** tạo Angular module cho mỗi tính năng độc lập trong ứng dụng (Ví dụ: `HEROES`).
 
+> **Nên** đặt module tính năng trong thư mục của tính năng đó (Ví dụ: `app/heroes`).
+
+> **Nên** đặt tên module file tính năng phản ánh đúng chức năng hoạt động của nó (Ví dụ: `app/heroes/heroes.module.ts`).
 
 
