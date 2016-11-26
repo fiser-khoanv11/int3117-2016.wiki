@@ -224,4 +224,64 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 > **Nên** đặt tên module file tính năng phản ánh đúng chức năng hoạt động của nó (Ví dụ: `app/heroes/heroes.module.ts`).
 
+## Component
+### Cách đặt tên
+> STYLE 05-02
+
+> **Nên** sử dụng dấu '-' để đặt tên cho phần tử selector của component.
+
+### Component giống như một phần tử
+> STYLE 05-03
+
+> **Nên** định nghĩa các component như một phần tử DOM thông qua selector.
+
+### Trích xuất template và style thành file riêng
+> STYLE 05-03
+
+> **Nên**  trích xuất template và style thành file riêng, khi chúng có nhiều hơn 3 dòng.
+
+> **Nên** đặt tên cho file template là `[component-name].component.html`.
+
+> **Nên** đặt tên cho file style là `[component-name].component.css`.
+
+### Khai báo các thuộc tính Input hoặc Output trên cùng 1 dòng
+> STYLE 05-12
+
+> **Nên** sử dụng `@Input` và `@Output` thay vì sử dụng thuộc tính `inputs` và `outputs`.
+
+> **Nên** đặt `@Input` hoặc `@Output` trên cùng dòng với các thuộc tính được khai báo.
+
+### Tránh việc đặt tên lại cho Input và Output
+> STYLE 05-13
+> **Tránh** việc đặt tên lại cho input và output, bất cứ khi nào có thể.
+
+### Chuỗi thứ tự các thành phần
+> STYLE 05-14
+
+> **Nên** đặt các thuộc tính trước các phương thức.
+
+> **Nên** đặt các thành phần private ở sau các thành phần public, sắp xếp theo alphabet.
+
+### Đặt Logic trong phần Services
+> STYLE 05-15
+
+> **Nên** giới hạn phần logic trong một component để nó chỉ thực hiện các yêu cầu dành cho view. Tất cả các phần logic khác sẽ được giao cho services.
+
+> **Nên** chuyển các phần logic hay được dùng lại vào service để component được đơn giản và tập trung vào các mục đính đã được đề ra của nó.
+
+### Không đặt tiền tố cho thuộc tính Output
+> STYLE 05-16
+
+> **Nên** đặt tên các sự kiện không có tiền tố `on`.
+
+> **Nên** đặt tên phương thức bắt sự kiện với tiền tố `on` và sau đó là tên sự kiện.
+
+### Đặt các biểu thức logic trong class component
+> STYLE 05-17
+
+> **Nên** đặt các biểu thức logic, tính toán trong class component, chứ không nên đặt trong template
+
+
+
+
 
