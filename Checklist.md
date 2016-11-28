@@ -281,7 +281,30 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 > **Nên** đặt các biểu thức logic, tính toán trong class component, chứ không nên đặt trong template
 
+## Directives
 
+### Dùng directive cho phần tử có sẵn
+> STYLE 06-01
 
+> **Nên** dùng thuộc tính directives khi biểu diễn logic mà không có template
 
+### Dùng HostBinding và HostListener
+> STYLE 06-03
 
+> **Xem xét** và quyết định dùng thẻ `@HostBinding` hay `@HostListener` đối với `@Directive` hoặc `@Component` tương ứng
+
+> **Nên** lựa chọn phù hợp
+
+## Services
+
+### Services và chức năng trong một Injector
+> STYLE 07-01
+
+> **Nên** dùng từng services như từng chức năng riêng trong một injector. Sử dụng để chia sẻ, xử lý dữ liệu hợp lý
+
+### Nhiệm vụ duy nhất
+> STYLE 07-02
+
+> **Nên** tạo services gắn với nhiệm vụ chỉ đóng gói trong bối cảnh của nó
+
+> **Nên* tạo service mới khi nhiệm vụ nó phục vụ với mục đích độc lập
