@@ -331,8 +331,8 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 ## Lifecycle Hooks
 
-### Kế thừa Lifecycle Hooks Interfaces
+### Thừ kế Lifecycle Hooks Interfaces
 > STYLE 09-01
 
-> **Nên** kế thừa (implements) lifecycle hook interfaces.
+> **Nên** thừ kế (implements) lifecycle hook interfaces.
 
