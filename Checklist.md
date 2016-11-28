@@ -1,7 +1,7 @@
 # Angular 2 Checklist
 
 ## Đơn nhiệm
-Áp dụng cho mọi component, service và các thành phần khác. Điều này giúp ứng dụng sạch sẽ, dễ đọc và duy trì, và dễ kiểm thử hơn.
+Áp dụng cho mọi component, service và các thành phần khác. Điều này giúp ứng dụng rõ ràng, dễ đọc và duy trì, và dễ kiểm thử hơn.
 
 ### Luật Một
 
@@ -302,9 +302,35 @@ Mỗi component, service, và pipe được đặt trong file riêng. Tất cả
 
 > **Nên** dùng từng services như từng chức năng riêng trong một injector. Sử dụng để chia sẻ, xử lý dữ liệu hợp lý
 
-### Nhiệm vụ duy nhất
+### Đơn nhiệm
 > STYLE 07-02
 
 > **Nên** tạo services gắn với nhiệm vụ chỉ đóng gói trong bối cảnh của nó
 
 > **Nên* tạo service mới khi nhiệm vụ nó phục vụ với mục đích độc lập
+
+### Khai báo một service
+> STYLE 07-03
+
+> **Nên** khai báo services vào Angular injector tại component cấp cao nhất, nơi chúng sẽ được dùng chung
+
+### Sử dụng @Injectable() Class Decorator
+> STYLE 07-04
+
+> **Nên** sử dụng `@Injectable`  class decorator thay vì `@Inject` 
+
+## Data Services
+
+### Chia tách các hàm lấy dữ liệu
+> STYLE 08-01
+
+> **Nên** tái cấu trúc logic dành cho việc xử lý dữ liệu và tương tác với dữ liệu bằng service
+> **Nên** Data Services được dùng cho lời gọi XHR (tạo ra request), local storage (ghi dữ liệu vào client), stashing (dấu) dữ liệu trong bộ nhớ và các hoạt động xử lý dữ liệu khác.
+
+## Lifecycle Hooks
+
+### Kế thừa Lifecycle Hooks Interfaces
+> STYLE 09-01
+
+> **Nên** kế thừa (implements) lifecycle hook interfaces
+
